@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0403-frog-jump](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0403-frog-jump) |
 | [0414-third-maximum-number](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0416-partition-equal-subset-sum) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0397-integer-replacement](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0403-frog-jump) |
 | [0416-partition-equal-subset-sum](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0416-partition-equal-subset-sum) |
@@ -520,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0785-is-graph-bipartite) |
@@ -644,9 +647,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Vaibhav-006/Leetcode-Practice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
